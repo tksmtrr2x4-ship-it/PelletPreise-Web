@@ -1147,28 +1147,28 @@
     {
       "day": "2026-11-30",
       "provider": "Wahr Energie",
-      "pricePerTon": 437.36,
-      "delivery": 53.51,
+      "pricePerTon": 436.36,
+      "delivery": 53.49,
       "tons": 3,
       "source": "auto"
     }
   ],
   "statuses": {
     "Bestwood Pellets": {
-      "date": 1796025303643,
+      "date": 1796073181645,
       "ok": true,
       "message": "OK"
     },
     "Schellinger KG": {
-      "date": 1796025305242,
+      "date": 1796073182862,
       "ok": true,
       "message": "OK"
     },
     "Wahr Energie": {
-      "date": 1796025305973,
+      "date": 1796073183475,
       "ok": true,
       "message": "OK"
     }
   },
-  "updated": "2026-11-30T07:55:05.980Z"
+  "updated": "2026-11-30T21:13:03.636Z"
 }
