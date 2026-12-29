@@ -1623,24 +1623,40 @@
       "delivery": 40,
       "tons": 3,
       "source": "auto"
+    },
+    {
+      "day": "2026-12-29",
+      "provider": "Bestwood Pellets",
+      "pricePerTon": 454.75,
+      "delivery": 40,
+      "tons": 3,
+      "source": "auto"
+    },
+    {
+      "day": "2026-12-29",
+      "provider": "Schellinger KG",
+      "pricePerTon": 445,
+      "delivery": 40,
+      "tons": 3,
+      "source": "auto"
     }
   ],
   "statuses": {
     "Bestwood Pellets": {
-      "date": 1798414869097,
+      "date": 1798505830500,
       "ok": true,
       "message": "OK"
     },
     "Schellinger KG": {
-      "date": 1798414870514,
+      "date": 1798505832421,
       "ok": true,
       "message": "OK"
     },
     "Wahr Energie": {
-      "date": 1798414873145,
+      "date": 1798505835141,
       "ok": false,
       "message": "Unerwartete Antwort des Servers"
     }
   },
-  "updated": "2026-12-27T23:41:13.146Z"
+  "updated": "2026-12-29T00:57:15.146Z"
 }
