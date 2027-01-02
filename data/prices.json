@@ -1691,20 +1691,20 @@
   ],
   "statuses": {
     "Bestwood Pellets": {
-      "date": 1798880375987,
-      "ok": false,
-      "message": "fetch failed"
+      "date": 1798906125887,
+      "ok": true,
+      "message": "OK"
     },
     "Schellinger KG": {
-      "date": 1798880419966,
+      "date": 1798906130377,
       "ok": false,
-      "message": "fetch failed"
+      "message": "Unexpected end of JSON input"
     },
     "Wahr Energie": {
-      "date": 1798880422708,
+      "date": 1798906132974,
       "ok": false,
       "message": "Unerwartete Antwort des Servers"
     }
   },
-  "updated": "2027-01-02T09:00:22.713Z"
+  "updated": "2027-01-02T16:08:52.981Z"
 }
